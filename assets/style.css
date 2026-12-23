@@ -1,31 +1,35 @@
-/* TextWise — shared styles (landing + legal pages). Brand colors match the apps. */
+/* TextWise — shared styles (landing + legal pages). Colours match the apps: iOS system blue and the
+   grouped-list greys of Settings. */
 :root {
-  --brand: #0F7B67;
-  --brand-dark: #0A5C4D;
-  --mint: #5DD6BA;
-  --mint-soft: #CDF3E9;
-  --bg: #F5FAF8;
+  --brand: #007AFF;
+  --brand-dark: #0062CC;
+  --brand-soft: #DCEBFF;
+  --on-brand-soft: #002A5C;
+  --caret: #8EC5FF;
+  --bg: #F2F2F7;
   --surface: #FFFFFF;
-  --surface-2: #E9EFEC;
-  --text: #16211E;
-  --muted: #4A5753;
-  --line: #D5DEDA;
-  --red: #C62828;
+  --surface-2: #E5E5EA;
+  --text: #1C1C1E;
+  --muted: #636366;
+  --line: #D1D1D6;
+  --red: #FF3B30;
   --max: 1080px;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --brand: #5DD6BA;
-    --brand-dark: #3FB89D;
-    --mint-soft: #123A33;
-    --bg: #0E1513;
-    --surface: #161D1B;
-    --surface-2: #1F2826;
-    --text: #E3ECE8;
-    --muted: #A7B5B0;
-    --line: #2C3633;
-    --red: #FF8A80;
+    --brand: #0A84FF;
+    --brand-dark: #409CFF;
+    --brand-soft: #0F2E52;
+    --on-brand-soft: #D6E8FF;
+    --caret: #5EA8F5;
+    --bg: #000000;
+    --surface: #1C1C1E;
+    --surface-2: #2C2C2E;
+    --text: #F2F2F7;
+    --muted: #AEAEB2;
+    --line: #38383A;
+    --red: #FF453A;
   }
 }
 
@@ -51,13 +55,13 @@ img { max-width: 100%; display: block; }
 
 /* Wordmark: Nunito Black + blinking caret (same as the app) */
 .wordmark { font-family: "Nunito", system-ui, sans-serif; font-weight: 900; color: var(--brand); text-decoration: none; letter-spacing: -0.02em; display: inline-flex; align-items: baseline; }
-.wordmark .caret { display: inline-block; width: .13em; height: .92em; margin-left: .06em; border-radius: 99px; background: var(--mint); transform: translateY(.14em); animation: blink 1.06s steps(1) infinite; }
+.wordmark .caret { display: inline-block; width: .13em; height: .92em; margin-left: .06em; border-radius: 99px; background: var(--caret); transform: translateY(.14em); animation: blink 1.06s steps(1) infinite; }
 .site-header .wordmark { font-size: 26px; }
 @keyframes blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .wordmark .caret { animation: none; } }
 
 /* Hero */
-.hero { padding: 72px 0 48px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.hero { padding: 72px 20px 48px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
 .hero h1 { font-size: clamp(36px, 5vw, 54px); line-height: 1.08; margin: 0 0 18px; letter-spacing: -0.02em; }
 .hero p.lead { font-size: 19px; color: var(--muted); margin: 0 0 28px; max-width: 34em; }
 .badges { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
@@ -67,14 +71,14 @@ img { max-width: 100%; display: block; }
 .note { font-size: 14px; color: var(--muted); }
 
 /* Demo card (diff like the app) */
-.demo { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 22px; box-shadow: 0 20px 50px -30px rgba(15, 123, 103, .45); }
+.demo { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 22px; box-shadow: 0 24px 60px -32px rgba(0, 122, 255, .5); }
 .demo .label { font-size: 13px; font-weight: 600; color: var(--muted); display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
 .demo .text { background: var(--surface-2); border-radius: 14px; padding: 14px 16px; font-size: 18px; line-height: 1.7; }
 del { color: var(--red); background: color-mix(in srgb, var(--red) 12%, transparent); text-decoration: line-through; }
 ins { color: var(--brand); background: color-mix(in srgb, var(--brand) 12%, transparent); text-decoration: none; font-weight: 600; }
 .chips { display: flex; gap: 8px; margin: 14px 0 0; flex-wrap: wrap; }
 .chip { border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-size: 14px; }
-.chip.on { background: var(--mint-soft); border-color: transparent; color: var(--text); }
+.chip.on { background: var(--brand-soft); border-color: var(--brand); color: var(--on-brand-soft); font-weight: 600; }
 
 /* Sections */
 section { padding: 56px 0; }
@@ -84,8 +88,8 @@ section .sub { color: var(--muted); margin: 0 0 32px; max-width: 40em; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
 .card h3 { margin: 10px 0 6px; font-size: 18px; }
 .card p { margin: 0; color: var(--muted); font-size: 15px; }
-.icon { width: 40px; height: 40px; border-radius: 12px; background: var(--mint-soft); color: var(--brand); display: grid; place-items: center; font-size: 20px; }
-.steps { counter-reset: s; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.icon { width: 40px; height: 40px; border-radius: 12px; background: var(--brand-soft); color: var(--brand); display: grid; place-items: center; font-size: 20px; }
+.steps { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
 .steps .card::before { counter-increment: s; content: counter(s); display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--brand); color: var(--surface); font-weight: 700; font-size: 15px; }
 .langs { display: flex; flex-wrap: wrap; gap: 8px; }
 .langs span { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 15px; }
@@ -115,8 +119,37 @@ section .sub { color: var(--muted); margin: 0 0 32px; max-width: 40em; }
 .site-footer a { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--text); }
 
+/* Store buttons */
+a.store-btn:hover { opacity: .88; }
+
+/* Mistakes and fixes, as the keyboard shows them */
+.err { color: var(--red); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 3px; background: color-mix(in srgb, var(--red) 10%, transparent); border-radius: 3px; }
+.fix { color: var(--brand); background: color-mix(in srgb, var(--brand) 13%, transparent); border-radius: 3px; font-weight: 600; }
+
+/* Hero demo: a message field and the TextWise keyboard under it */
+.demo .field { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 12px 16px; font-size: 17px; line-height: 1.6; }
+.kb { margin-top: 14px; background: var(--surface-2); border-radius: 20px; padding: 12px; }
+.kb-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.kb-pill { background: var(--surface); border-radius: 999px; padding: 4px 12px; font-size: 13px; color: var(--text); }
+.kb-replace { background: var(--brand); color: #fff; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600; }
+.kb .wordmark { font-size: 18px; }
+.kb-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
+.kb-actions span { background: var(--surface); border-radius: 10px; padding: 6px 4px; text-align: center; font-size: 13px; font-weight: 600; border: 1.5px solid transparent; }
+.kb-actions span.on { border-color: var(--brand); color: var(--brand); }
+.kb-result { background: var(--surface); border-radius: 12px; padding: 10px 12px; font-size: 16px; line-height: 1.6; }
+
+/* Screenshots */
+.shots { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 18px; }
+.shots figure { margin: 0; flex: 0 0 230px; scroll-snap-align: start; }
+.shots img { width: 100%; height: auto; border-radius: 28px; border: 1px solid var(--line); background: var(--surface); }
+.shots figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; text-align: center; }
+
+/* Premium */
+ul.plain { margin: 8px 0 0; padding-left: 20px; color: var(--muted); font-size: 15px; }
+ul.plain li { margin: 4px 0; }
+
 @media (max-width: 860px) {
-  .hero { grid-template-columns: 1fr; padding-top: 40px; }
+  .hero { grid-template-columns: 1fr; padding-top: 40px; padding-left: 16px; padding-right: 16px; }
   .grid, .steps { grid-template-columns: 1fr; }
   .nav .hide-sm { display: none; }
   .nav { gap: 12px; font-size: 14px; }

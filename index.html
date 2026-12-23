@@ -3,20 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TextWise — Fix grammar in any app</title>
-  <meta name="description" content="TextWise fixes grammar, spelling and punctuation in any app and rewrites your text in a formal, friendly or short tone. No new keyboard needed.">
+  <title>TextWise — AI keyboard for grammar, tone and translation</title>
+  <meta name="description" content="TextWise is an AI keyboard that fixes grammar and spelling, rewrites your message in a formal, friendly or short tone and translates it into 46 languages, right in any app. Every fix is highlighted and explained.">
   <link rel="canonical" href="https://textwise.turnaworks.com/">
-  <meta property="og:title" content="TextWise — Fix grammar in any app">
-  <meta property="og:description" content="Grammar and spelling fixes with every change highlighted, plus formal, friendly and short rewrites.">
-  <meta property="og:image" content="https://textwise.turnaworks.com/assets/app-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TextWise — AI keyboard for grammar, tone and translation">
+  <meta property="og:description" content="Fix grammar, change the tone and translate in any app. See every fix and learn as you write.">
+  <meta property="og:image" content="https://textwise.turnaworks.com/assets/og-image.jpg">
   <meta property="og:url" content="https://textwise.turnaworks.com/">
-  <meta name="theme-color" content="#0F7B67">
+  <meta name="apple-itunes-app" content="app-id=6839583738">
+  <meta name="theme-color" content="#007AFF">
   <link rel="icon" type="image/png" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&display=swap">
   <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "TextWise",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "ProductivityApplication",
+    "description": "AI keyboard that fixes grammar and spelling, changes the tone and translates text in any app.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "TurnaWorks", "url": "https://turnaworks.com" },
+    "sameAs": [
+      "https://apps.apple.com/app/id6839583738",
+      "https://play.google.com/store/apps/details?id=com.turnaworks.textwise"
+    ]
+  }
+  </script>
 </head>
 <body>
 <header class="site-header">
@@ -25,6 +43,7 @@
     <nav class="nav">
       <a class="hide-sm" href="#features">Features</a>
       <a class="hide-sm" href="#how">How it works</a>
+      <a class="hide-sm" href="#languages">Languages</a>
       <a href="/support/">Support</a>
     </nav>
   </div>
@@ -34,18 +53,28 @@
   <div class="wrap hero">
     <div>
       <h1>Write clearly in every app.</h1>
-      <p class="lead">TextWise fixes grammar, spelling and punctuation in seconds, shows you exactly what changed and rewrites your text in a formal, friendly or short tone. Keep your keyboard — just select, share and improve.</p>
+      <p class="lead">TextWise is an AI keyboard that fixes your grammar, changes the tone and translates your message right where you type. Every fix is highlighted and explained, so you learn as you write.</p>
       <div class="badges">
-        <span class="store-btn" aria-label="Coming soon on the App Store"><span><small>Coming soon on the</small>App Store</span></span>
-        <span class="store-btn" aria-label="Coming soon on Google Play"><span><small>Coming soon on</small>Google Play</span></span>
+        <a class="store-btn" href="https://apps.apple.com/app/id6839583738"><span><small>Download on the</small>App Store</span></a>
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.turnaworks.textwise"><span><small>Get it on</small>Google Play</span></a>
       </div>
+      <p class="note">Free to try. No account needed.</p>
     </div>
-    <div class="demo" aria-label="Example correction">
-      <div class="label">✦ 4 suggestions</div>
-      <div class="text"><del>i</del><ins>I</ins> <del>cant</del><ins>can't</ins> come <del>tomorow</del><ins>tomorrow</ins>, <del>im</del><ins>I'm</ins> sick.</div>
-      <div class="chips">
-        <span class="chip on">Corrected</span>
-        <span class="chip">Formal</span>
+    <div class="demo" aria-label="Example: the TextWise keyboard fixing a message">
+      <div class="field">Sorry, I <span class="err">can't to come</span> tomorrow. I <span class="err">am sick since</span> Monday.</div>
+      <div class="kb">
+        <div class="kb-top">
+          <span class="kb-pill" aria-hidden="true">← ⌨︎</span>
+          <span class="wordmark" aria-hidden="true">textwise<span class="caret"></span></span>
+          <span class="kb-replace">✓ Replace</span>
+        </div>
+        <div class="kb-actions">
+          <span class="on">Improve</span><span>Alternatives</span><span>Translate</span>
+        </div>
+        <div class="kb-result">Sorry, I <span class="fix">can't make it</span> tomorrow. I <span class="fix">have been sick since</span> Monday.</div>
+      </div>
+      <div class="chips" aria-label="Tones">
+        <span class="chip on">Formal</span>
         <span class="chip">Friendly</span>
         <span class="chip">Short</span>
       </div>
@@ -55,38 +84,52 @@
   <section id="features">
     <div class="wrap">
       <h2>Everything you need to send it with confidence</h2>
-      <p class="sub">Built for quick messages and serious emails alike, in the apps you already use.</p>
+      <p class="sub">Built for quick chats and serious emails alike, in the apps you already use.</p>
       <div class="grid">
         <div class="card">
           <div class="icon" aria-hidden="true">⌨︎</div>
-          <h3>No new keyboard</h3>
-          <p>Select text anywhere, tap Share and choose Improve. On Android it's also right in the text selection menu.</p>
+          <h3>AI keyboard for every app</h3>
+          <p>Keep typing on your usual keyboard. Switch to TextWise, tap Improve, Alternatives or Translate, then Replace puts the result straight into your message.</p>
         </div>
         <div class="card">
           <div class="icon" aria-hidden="true">✓</div>
           <h3>See every fix</h3>
-          <p>Changes are highlighted word by word, each with a short explanation. Toggle Compare to see the clean result.</p>
+          <p>Each change is highlighted with a short explanation of why, so you don't just get a better text, you learn the rule behind it.</p>
         </div>
         <div class="card">
           <div class="icon" aria-hidden="true">✎</div>
-          <h3>Three tones</h3>
-          <p>Get formal, friendly and short rewrites of the same message in one tap, and pick your default tone.</p>
+          <h3>The right tone</h3>
+          <p>Formal for work emails, friendly for friends and colleagues, short when you just want to get to the point. Several options for each.</p>
         </div>
         <div class="card">
           <div class="icon" aria-hidden="true">文</div>
-          <h3>10 languages</h3>
-          <p>Automatic language detection, or choose the language yourself before you improve.</p>
+          <h3>Learn as you translate</h3>
+          <p>Translate into any of 46 languages. In the Translate tab every part is colour-coded: tap one to see how it was translated and which words are worth learning.</p>
         </div>
         <div class="card">
           <div class="icon" aria-hidden="true">▦</div>
-          <h3>Practice mode</h3>
-          <p>Build sentences word by word in a quick English ↔ Turkish game, with hints and grammar notes.</p>
+          <h3>Practice</h3>
+          <p>Build sentences word by word in a quick translation game, with hints, grammar notes and a streak to keep going.</p>
         </div>
         <div class="card">
           <div class="icon" aria-hidden="true">⦸</div>
-          <h3>Private by choice</h3>
-          <p>No account or sign-up. Turn history off and your texts aren't stored after they're improved.</p>
+          <h3>Private by design</h3>
+          <p>The keyboard sends text only when you tap an action, and your texts aren't stored on our servers. No account or sign-up.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" aria-label="Screenshots">
+    <div class="wrap">
+      <h2>See it in action</h2>
+      <p class="sub">The TextWise keyboard on top of your messages, and the app's Translate and Practice tabs.</p>
+      <div class="shots">
+        <figure><img src="/assets/screens/01-keyboard-improve.jpg" width="600" height="1305" loading="lazy" alt="The TextWise keyboard under a message, with every fix highlighted in blue"><figcaption>Fix it without leaving the app</figcaption></figure>
+        <figure><img src="/assets/screens/02-keyboard-tones.jpg" width="600" height="1305" loading="lazy" alt="Formal, friendly and short rewrites of the same message"><figcaption>Find the right tone</figcaption></figure>
+        <figure><img src="/assets/screens/03-keyboard-translate.jpg" width="600" height="1305" loading="lazy" alt="A chat reply translated by the keyboard"><figcaption>Translate as you chat</figcaption></figure>
+        <figure><img src="/assets/screens/04-learn-as-you-translate.jpg" width="600" height="1305" loading="lazy" alt="A translated phrase with how it was translated and words worth learning"><figcaption>Learn as you translate</figcaption></figure>
+        <figure><img src="/assets/screens/05-practice.jpg" width="600" height="1305" loading="lazy" alt="A sentence-building practice exercise"><figcaption>Practice in a quick game</figcaption></figure>
       </div>
     </div>
   </section>
@@ -94,31 +137,61 @@
   <section id="how">
     <div class="wrap">
       <h2>How it works</h2>
-      <p class="sub">Three steps, wherever you write.</p>
+      <p class="sub">Set it up once, then fix your text wherever you write.</p>
       <div class="steps">
-        <div class="card"><h3>Select your text</h3><p>In email, chats, notes or any other app — or paste it into TextWise.</p></div>
-        <div class="card"><h3>Tap Improve</h3><p>From the Share sheet (or the selection menu on Android). TextWise opens right on top.</p></div>
-        <div class="card"><h3>Copy the result</h3><p>Review the highlighted fixes, pick a tone and copy or share the improved text.</p></div>
+        <div class="card"><h3>Turn on the keyboard</h3><p>Turn on TextWise in your keyboard settings (on iPhone, also allow Full Access). The app walks you through it.</p></div>
+        <div class="card"><h3>Write as usual</h3><p>In any app, type your message on the keyboard you already use.</p></div>
+        <div class="card"><h3>Switch to TextWise</h3><p>Tap Improve, Alternatives or Translate. Every change is highlighted.</p></div>
+        <div class="card"><h3>Tap Replace</h3><p>The new text goes straight into your message, and you can undo it.</p></div>
       </div>
+      <p class="note" style="margin-top:18px">You can also select text and send it to TextWise from the Share menu (or the text selection menu on Android), or paste it into the app.</p>
     </div>
   </section>
 
   <section id="languages">
     <div class="wrap">
-      <h2>Supported languages</h2>
-      <p class="sub">Grammar, spelling and punctuation checks in:</p>
+      <h2>46 languages</h2>
+      <p class="sub">Grammar and spelling checks, tone rewrites and translation in all of them. TextWise detects the language for you. The app itself is available in 18 languages.</p>
       <div class="langs">
-        <span>English</span><span>Turkish</span><span>Spanish</span><span>German</span><span>French</span>
-        <span>Italian</span><span>Portuguese</span><span>Dutch</span><span>Russian</span><span>Arabic</span>
+        <span>English</span><span>Turkish</span><span>Spanish</span><span>French</span><span>German</span><span>Italian</span>
+        <span>Portuguese</span><span>Dutch</span><span>Polish</span><span>Russian</span><span>Ukrainian</span><span>Arabic</span>
+        <span>Hebrew</span><span>Persian</span><span>Urdu</span><span>Hindi</span><span>Bengali</span><span>Tamil</span>
+        <span>Chinese</span><span>Japanese</span><span>Korean</span><span>Vietnamese</span><span>Thai</span><span>Indonesian</span>
+        <span>Malay</span><span>Filipino</span><span>Swedish</span><span>Norwegian</span><span>Danish</span><span>Finnish</span>
+        <span>Estonian</span><span>Latvian</span><span>Lithuanian</span><span>Czech</span><span>Slovak</span><span>Hungarian</span>
+        <span>Romanian</span><span>Bulgarian</span><span>Croatian</span><span>Serbian</span><span>Greek</span><span>Catalan</span>
+        <span>Georgian</span><span>Azerbaijani</span><span>Kazakh</span><span>Swahili</span>
       </div>
+    </div>
+  </section>
+
+  <section id="premium">
+    <div class="wrap">
+      <h2>Start free</h2>
+      <p class="sub">Try TextWise with free improvements. Premium unlocks everything:</p>
+      <div class="card" style="max-width:560px">
+        <h3>TextWise Premium</h3>
+        <ul class="plain">
+          <li>Unlimited improvements</li>
+          <li>Formal, friendly and short rewrites</li>
+          <li>Educational translation in 46 languages</li>
+          <li>Improve, rewrite and translate from your keyboard</li>
+        </ul>
+      </div>
+      <p class="note" style="margin-top:14px">Plans and prices are shown in the app and may vary by country. Subscriptions renew automatically and can be cancelled anytime in your App Store or Google Play account.</p>
     </div>
   </section>
 
   <section>
     <div class="wrap">
       <div class="cta">
-        <h2>Questions or feedback?</h2>
-        <p>We read every message. <a href="/support/" style="color:#fff;font-weight:600">Visit Support →</a></p>
+        <h2>Write it right, everywhere</h2>
+        <p>Get TextWise for iPhone and Android.</p>
+        <div class="badges" style="justify-content:center;margin-top:20px">
+          <a class="store-btn" href="https://apps.apple.com/app/id6839583738" style="background:#fff;color:#1C1C1E"><span><small>Download on the</small>App Store</span></a>
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.turnaworks.textwise" style="background:#fff;color:#1C1C1E"><span><small>Get it on</small>Google Play</span></a>
+        </div>
+        <p style="margin-top:18px">Questions or feedback? <a href="/support/" style="color:#fff;font-weight:600">Visit Support →</a></p>
       </div>
     </div>
   </section>
